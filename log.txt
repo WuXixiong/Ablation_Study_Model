@@ -1,0 +1,17 @@
+[ERROR] Failed to process /uniparser/users/wuchenkai/oatest01/image_metadata_sampled.json: name 'time' is not defined
+[ERROR] Failed to process /uniparser/users/wuchenkai/oatest01/image_metadata_sampled.json: name 'datetime' is not defined
+[2025-07-22 09:11:47.455951] Started: /uniparser/users/wuchenkai/oatest01/image_metadata_sampled.json
+[2025-07-22 09:11:59.461933] Finished: /uniparser/users/wuchenkai/oatest01/image_metadata_sampled.json | Time: 12.01s | Prompt: 15080, Completion: 2847, Total: 17927
+[2025-07-22 09:18:07.133068] Started: /uniparser/users/wuchenkai/oatest01/image_metadata_sampled.json
+[2025-07-22 09:18:11.571575] Finished: /uniparser/users/wuchenkai/oatest01/image_metadata_sampled.json | Time: 4.44s | Prompt: 0, Completion: 0, Total: 0
+[2025-07-22 09:18:39.233862] Started: /uniparser/users/wuchenkai/oatest01/image_metadata_sampled.json
+[2025-07-22 09:19:21.800026] Finished: /uniparser/users/wuchenkai/oatest01/image_metadata_sampled.json | Time: 42.57s | Prompt: 14170, Completion: 13960, Total: 28130
+[2025-07-22 09:29:58.129721] Started: /uniparser/users/wuchenkai/oatest01/image_metadata_sampled_4o_processed.json
+[2025-07-22 09:30:07.991609] Finished: /uniparser/users/wuchenkai/oatest01/image_metadata_sampled_4o_processed.json | Time: 9.86s | Prompt: 23867, Completion: 2638, Total: 26505
+[2025-07-22 09:30:07.991998] Started: /uniparser/users/wuchenkai/oatest01/image_metadata_sampled.json
+[2025-07-22 09:30:14.066751] Finished: /uniparser/users/wuchenkai/oatest01/image_metadata_sampled.json | Time: 6.07s | Prompt: 10568, Completion: 964, Total: 11532
+[2025-07-22 09:30:14.067248] Started: /uniparser/users/wuchenkai/oatest01/image_metadata_sampled_o4mini_processed.json
+[2025-07-22 09:30:17.580574] Finished: /uniparser/users/wuchenkai/oatest01/image_metadata_sampled_o4mini_processed.json | Time: 3.51s | Prompt: 0, Completion: 0, Total: 0
+[2025-07-22 09:30:44.061086] Started: /uniparser/users/wuchenkai/oatest01/image_metadata_sampled_4o_processed.json
+[2025-07-22 09:32:12.466948] Started: /uniparser/users/wuchenkai/oatest01/image_metadata_sampled.json
+[2025-07-22 09:32:33.159366] Finished: /uniparser/users/wuchenkai/oatest01/image_metadata_sampled.json | Time: 20.69s | Prompt: 9795, Completion: 5921, Total: 27431
